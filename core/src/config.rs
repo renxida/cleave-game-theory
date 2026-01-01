@@ -1,0 +1,58 @@
+#[derive(Clone, Debug)]
+pub struct Config {
+    pub initial_segments: u32,
+    pub min_segments: u32,
+    pub food_value: u32,
+    pub food_spawn_rate: u32,
+    pub max_food: usize,
+    pub combat_damage: u32,
+    pub link_protection: f32,
+    pub link_attack_bonus: f32,
+    pub unlink_cost: u32,
+    pub unlink_delay: u32,
+    pub world_size: f32,
+    pub vision_range: f32,
+    pub attack_range: f32,
+    pub move_speed: f32,
+    pub respawn_delay: u32,
+    pub kill_loot_fraction: f32,
+    pub prey_segments: u32,
+    pub prey_spawn_interval: u32,
+    pub max_prey: usize,
+    pub prey_value: u32,
+    pub predator_spawn_interval: u32,
+    pub max_predators: usize,
+    pub predator_damage: u32,
+    pub predator_speed: f32,
+}
+
+impl Default for Config {
+    fn default() -> Self {
+        Self {
+            initial_segments: 10,
+            min_segments: 1,
+            food_value: 2,
+            food_spawn_rate: 2,
+            max_food: 30,
+            combat_damage: 2,
+            link_protection: 0.5,
+            link_attack_bonus: 1.5,
+            unlink_cost: 1,
+            unlink_delay: 3,
+            world_size: 100.0,
+            vision_range: 15.0,
+            attack_range: 3.0,
+            move_speed: 2.0,
+            respawn_delay: 10,
+            kill_loot_fraction: 0.5,
+            prey_segments: 30,
+            prey_spawn_interval: 50,
+            max_prey: 5,
+            prey_value: 20,
+            predator_spawn_interval: 100,
+            max_predators: 2,
+            predator_damage: 5,
+            predator_speed: 2.5,
+        }
+    }
+}

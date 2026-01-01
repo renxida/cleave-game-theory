@@ -1,0 +1,8 @@
+[package]
+name = "cleave-training"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+cleave-core = { path = "../core" }
+rand = "0.8"
